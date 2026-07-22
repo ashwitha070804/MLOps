@@ -1,0 +1,7 @@
+dvc
+pandas 
+numpy 
+scikit-learn
+mlflow
+#.dvc/cache/files/md5/ae/5750611a6d7b84ec7a4913746c37bd
+#.dvc/cache/files/md5/67/7fcaa49a2ebf9857084427952667d8
